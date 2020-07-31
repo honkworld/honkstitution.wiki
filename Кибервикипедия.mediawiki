@@ -19,11 +19,11 @@
 * ПУЗИКИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИИ
 
 == Великие цитаты ==
-<blockquote>
-* Я боюсь пузиков<ref name=":0">https://t.me/honka_chat</ref>
-* Кто сказал что я боюсь пузиков?<ref name=":0" />
-* Я сказал<ref name=":0" />
-</blockquote>
+
+<blockquote>Я боюсь пузиков<ref name=":0">https://t.me/honka_chat</ref></blockquote>
+<blockquote>Кто сказал что я боюсь пузиков?<ref name=":0" /></blockquote>
+<blockquote>Я сказал<ref name=":0" /></blockquote>
+
 
 == Также известен как ==
 
@@ -47,6 +47,7 @@
 * Леонид - ленечка, он же не Daniel Glitch?, льоня одним словом
 * jDan734 - Кайзер
 * Losashik - ник говорит сам за себя 🌚
+* sliva0 - создатель бота @sliva0bot, знает c++, go, brainfuck
 
 == Помним, любим, скорбим... дубасим! ==
 
